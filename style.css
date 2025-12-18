@@ -1,0 +1,353 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navigation Bar */
+nav {
+  background: linear-gradient(135deg, #4e6e7c, #1f3b49);
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s ease;
+}
+
+nav:hover {
+  background: linear-gradient(135deg, #3e5a64, #16303f);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #FFD700;
+}
+
+/* Profile Icon */
+.profile-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-icon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Main Content Layout */
+.container {
+  display: flex;
+  height: 100vh;
+  padding: 20px;
+}
+
+.left-section {
+  flex: 3;
+  padding: 20px;
+  overflow-y: auto;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.feed-item {
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.feed-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.feed-item .user-info {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.feed-item .user-info .user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.feed-item .user-info .username {
+  font-size: 1rem;
+  color: #333;
+}
+
+.feed-content {
+  display: flex;
+  flex-direction: row;
+}
+
+.feed-image {
+  width: 80%; /* Adjusted width for landscape */
+  height: 200px; /* Set a fixed height for landscape */
+  object-fit: cover; /* Make sure the images maintain aspect ratio */
+  margin: 10px 0;
+  transition: transform 0.3s ease-in-out;
+}
+
+.feed-image:hover {
+  transform: scale(1.05); /* Zoom effect on hover */
+}
+
+.description {
+  padding: 10px;
+  font-size: 14px;
+  color: #555;
+  width: 50%;
+}
+
+.description strong {
+  font-weight: bold;
+}
+
+.right-section {
+  flex: 1;
+  padding: 20px;
+  background-color: #f1f1f1;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  width: 80%;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.search-button {
+  padding: 10px 20px;
+  border-radius: 4px;
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+  border: none;
+  margin-left: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+  background-color: #FFD700;
+}
+
+.categories {
+  margin-bottom: 20px;}
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .feed-item {
+    animation: fadeIn 0.5s ease-out;
+  } 
+  
+  /* Central Search Bar Style */
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  animation: fadeIn 1s ease-out;
+  
+}
+
+
+/* Animation for fading in */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Search Input Styling */
+.central-search-input {
+  width: 60%;
+  padding: 15px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  border: 2px solid #ddd;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Focus Animation for Input */
+.central-search-input:focus {
+  border-color: #353432;
+  box-shadow: 0 0 8px rgba(35, 34, 32, 0.8);
+}
+
+/* Search Button Styling */
+.search-button {
+  padding: 15px 30px;
+  background-color: #333;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover Animation for Button */
+.search-button:hover {
+  background-color: #181816;
+  transform: scale(1.05);
+}
+
+.carousel {
+  display: flex;
+  overflow-x: scroll;
+  gap: 20px;
+}
+
+.photographer {
+  text-align: center;
+  width: 150px;
+}
+
+.photographer img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+
+.photographer a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-top: 10px;
+  display: block;
+}
+
+.tags-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  background-color: #191814;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.tag:hover {
+  background-color: #252421;
+}
+.recent-activity ul {
+  list-style: none;
+}
+
+.recent-activity li {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.recent-activity a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.recent-activity a:hover {
+  color: #242420;
+}
+.feed-actions {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  border-top: 1px solid #ddd;
+  margin-top: 10px;
+}
+
+.feed-actions button {
+  background-color: #f1f1f1;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.feed-actions button i {
+  font-size: 16px;
+}
+
+.feed-actions button:hover {
+  background-color: #ffd700;
+  transform: scale(1.05);
+}
+
+
+
+
+  

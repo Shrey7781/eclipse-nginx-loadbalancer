@@ -1,0 +1,14 @@
+{
+  "name": "eclipse",
+  "version": "1.0.0",
+  "description": "ECLIPSE frontend served using Node.js and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
